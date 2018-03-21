@@ -9,7 +9,7 @@
 6) create an ```App``` folder and create ```index.js```, ```index.html``` and ```index.cssv file.
 7) create a ```webpack.config.js``` file. check the repo for sample.
 8) in ```package.json```, add a new property named ```'create'``` under scripts with a value of ```'webpack'```. 
-9) add a section 'babel' as follows - ```"babel" : { "presets" : ["env", "react"]}```. ```env``` - transpiles latest JS code , ```react``` - transpiles react code. **without this the react code will not compile.**
+9) add a section ```babel``` as follows - ```"babel" : { "presets" : ["env", "react"]}```. ```env``` - transpiles latest JS code , ```react``` - transpiles react code. **without this the react code will not compile.**
 10) run the command - ```npm run create``` . the dist folder will be created with the final output.
 11) run command to install webpack-dev-server to enable continuous changes being reflected in browser without running npm run create repeatedly. ```npm install --save-dev webpack-dev-server```
 12) in ```package.json```, under ```'scripts'``` add ```'start':'webpack-dev-server --open'```
