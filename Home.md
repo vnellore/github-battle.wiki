@@ -12,4 +12,4 @@
 9) add a section 'babel' as follows - ```"babel" : { "presets" : ["env", "react"]}```. ```env``` - transpiles latest JS code , ```react``` - transpiles react code. **without this the react code will not compile.**
 10) run the command - ```npm run create``` . the dist folder will be created with the final output.
 11) run command to install webpack-dev-server to enable continuous changes being reflected in browser without running npm run create repeatedly. ```npm install --save-dev webpack-dev-server```
-12) in _package.json_, under 'scripts' add ```'start':'webpack-dev-server --open'```
+12) in ```package.json```, under ```'scripts'``` add ```'start':'webpack-dev-server --open'```
