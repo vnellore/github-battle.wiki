@@ -2,7 +2,7 @@
 
 ## Steps to setup a React JS project without using _create-react-app_
 1) make a project directory
-2) change to directory and run command - _npm init_
+2) change to directory and run command - ```npm init```
 3) install react and react-dom - _npm install --save react react-dom_
 4) install dev dependencies - _npm install --save-dev babel-core babel-loader babel-preset-env babel-preset-react css-loader style-loader html-webpack-plugin webpack webpack-dev-server_
 5) for webpack v4 also run - _npm install --save-dev webpack-cli_
