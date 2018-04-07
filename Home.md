@@ -13,3 +13,6 @@
 10) run the command - ```npm run create``` . the dist folder will be created with the final output.
 11) run command to install webpack-dev-server to enable continuous changes being reflected in browser without running npm run create repeatedly. ```npm install --save-dev webpack-dev-server```
 12) in ```package.json```, under ```'scripts'``` add ```'start':'webpack-dev-server --open'```
+
+## Links
+ _React Router Training Link_ - https://reacttraining.com/react-router/web/example/basic
