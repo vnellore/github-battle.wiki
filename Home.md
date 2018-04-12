@@ -6,7 +6,7 @@
 3) install react and react-dom - ```npm install --save react react-dom```
 4) install dev dependencies - ```npm install --save-dev babel-core babel-loader babel-preset-env babel-preset-react css-loader style-loader html-webpack-plugin webpack webpack-dev-server```
 5) for webpack v4 also run - ```npm install --save-dev webpack-cli```
-6) create an ```App``` folder and create ```index.js```, ```index.html``` and ```index.cssv file.
+6) create an ```App``` folder and create ```index.js```, ```index.html``` and ```index.css``` file.
 7) create a ```webpack.config.js``` file. check the repo for sample.
 8) in ```package.json```, add a new property named ```'create'``` under scripts with a value of ```'webpack'```. 
 9) add a section ```babel``` as follows - ```"babel" : { "presets" : ["env", "react"]}```. ```env``` - transpiles latest JS code , ```react``` - transpiles react code. **without this the react code will not compile.**
